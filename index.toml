@@ -535,6 +535,10 @@ file = "mods/shuttfup.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/simulated-copycats.pw.toml"
 metafile = true
 
