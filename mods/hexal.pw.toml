@@ -1,8 +1,8 @@
 name = "hexal"
-filename = "hexal-0.3.1-NEOFORGE-DEVEL-pre-15.jar"
+filename = "hexal-0.3.1-NEOFORGE-DEVEL-pre-16.jar"
 side = "both"
 
 [download]
-url = "https://github.com/jackdavidson1/hexal-neoforge-1.21.1/releases/download/temp/hexal-0.3.1-NEOFORGE-DEVEL-pre-15.jar"
+url = "https://github.com/jackdavidson1/hexal-neoforge-1.21.1/releases/download/per-16/hexal-0.3.1-NEOFORGE-DEVEL-pre-16.jar"
 hash-format = "sha256"
-hash = "b326fb082579d94369404b7da48f417eb8dba79700b89330da706ffdb3759798"
+hash = "2785cf5004c11b2f429c7f86bc878741068dfb463ad8c012dcd104508e05c9a1"

@@ -1,13 +1,13 @@
 name = "Configurable"
-filename = "configurable-3.5.3+1.21.1-fabric.jar"
+filename = "configurable-3.5.4+1.21.1-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lGffrQ3O/versions/cPlLsQXj/configurable-3.5.3%2B1.21.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/lGffrQ3O/versions/yjmG5Ep6/configurable-3.5.4%2B1.21.1-fabric.jar"
 hash-format = "sha512"
-hash = "4b6dfae2d08baab4796862b576c4977ed723728194ffb889ac545bed62f75ae8289ebd199db7fad7c76491eab2a7af0b25f41793d8cb3e4398078164467b278d"
+hash = "42a51c646e861c8e1d1127ec2a70368390cdf232e464694ff425271f9a0061d8d39a5446998fd98c4106097d821f256f7cf28e75e40f6fc13df089f7657988ca"
 
 [update]
 [update.modrinth]
 mod-id = "lGffrQ3O"
-version = "cPlLsQXj"
+version = "yjmG5Ep6"

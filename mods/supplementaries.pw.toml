@@ -1,13 +1,13 @@
 name = "Supplementaries"
-filename = "supplementaries-1.21.1-4.0.2-fabric.jar"
+filename = "supplementaries-1.21.1-4.1.10-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/CjTooKpp/supplementaries-1.21.1-4.0.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/yPafdfzC/supplementaries-1.21.1-4.1.10-fabric.jar"
 hash-format = "sha512"
-hash = "b55d0251f0f563ea6d7a415d0d99041eeba98b1ba0db0b884e9f10039ea2690fd9f2a9bf7b598b0235bfd8990e95a5c422b02df828bef6967927d92a7c00c476"
+hash = "2d9ea534a3b8bdb2167d439dbb0b2341ff8ef8c41e4afd93089d1f1802869dce6245cc53bf73e958f14f4e64b07d7a598bc5b4d0ee730bacdcd128e6f43b5230"
 
 [update]
 [update.modrinth]
 mod-id = "fFEIiSDQ"
-version = "CjTooKpp"
+version = "yPafdfzC"

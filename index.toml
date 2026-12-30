@@ -52,10 +52,6 @@ file = "config/xaero/minimap/profiles/default.cfg"
 file = "config/xaero/world-map/client.cfg"
 
 [[files]]
-file = "mods/HexParty.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/accessories.pw.toml"
 metafile = true
 
@@ -311,6 +307,10 @@ metafile = true
 file = "mods/hexcasting-fabric-1.21.1-0.12.0-devel-pre-64.jar"
 
 [[files]]
+file = "mods/hexparty.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/hextra.pw.toml"
 metafile = true
 
@@ -503,7 +503,11 @@ file = "mods/remove-terralith-intro-message.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/resourceful-lib.pw.toml"
+file = "mods/resourceful-lib-fabric.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib-forge.pw.toml"
 metafile = true
 
 [[files]]

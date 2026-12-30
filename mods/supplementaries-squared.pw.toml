@@ -1,13 +1,13 @@
 name = "Supplementaries Squared"
-filename = "suppsquared-fabric-1.21-1.2.18.jar"
+filename = "suppsquared-1.21-1.2.19-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/dCCkNFwE/versions/wNDokve9/suppsquared-fabric-1.21-1.2.18.jar"
+url = "https://cdn.modrinth.com/data/dCCkNFwE/versions/kt9KJ5Nh/suppsquared-1.21-1.2.19-fabric.jar"
 hash-format = "sha512"
-hash = "ed882f7ea6b4ada2c5de9b091c3345ae92ddb659e27fc90ffb0480c4f68e55c4ff395b4cac545c3a7b94c69d2b06e8de2b86e9347768b04c82b69f066f7d3ea2"
+hash = "66f7661d804ee5690f717f673a2d5794e6ba067c1b3f90fcc5f629a52f5886170b59edf07f49aaff5aa0c94235da807a446daa5b0c7ca0909f4e30de632974ca"
 
 [update]
 [update.modrinth]
 mod-id = "dCCkNFwE"
-version = "wNDokve9"
+version = "kt9KJ5Nh"

@@ -1,13 +1,13 @@
 name = "Estrogen"
-filename = "estrogen-6.0.12+1.21.1-fabric.jar"
+filename = "estrogen-6.0.13+1.21.1-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/HhIJW8n1/versions/4aH1vWxf/estrogen-6.0.12%2B1.21.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/HhIJW8n1/versions/jgm0TdQZ/estrogen-6.0.13%2B1.21.1-fabric.jar"
 hash-format = "sha512"
-hash = "b236f17cb56e21d15fd955ba13e9a0333575b426e9822a54c3fd35506b9234185e65f783cd1b547e3b3e790b774d3544c152e9a91178bc313860651b6b844f88"
+hash = "1492e464a62fff0f772ba57bf3a8b6008fb5fd42b332fe6738437c8d2563bc91652dcf5c0dbbf0c1a512b5b1f79896c62d1b8f5f329641d34767e19770ee441b"
 
 [update]
 [update.modrinth]
 mod-id = "HhIJW8n1"
-version = "4aH1vWxf"
+version = "jgm0TdQZ"
